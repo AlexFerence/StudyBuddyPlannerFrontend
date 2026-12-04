@@ -22,8 +22,9 @@ The images below shows the dashboard along with the friends tab. The dashboard w
 
 The second image shows the tasks tab. This is where students could create tasks, see the sessions they have worked on each task, and start a time for their specific tasks if they wish. The time spent on their tasks would then be factored into the dashboard analytics shown above.
 
- ![dashboard](Images/laptopDashboard.png) | ![tasks](Images/laptop2.png)
- --- | ---
+<img src="Images/laptopDashboard.png" alt="dashboard" width="100%">
+
+<img src="Images/laptop2.png" alt="tasks" width="100%">
 
 
 The video below runs through the view one may see when accessing the web application from mobile. The front end (within a seperate repo) was designed to accomodate varying screen sizes. All data is dynamically pulled from the backend using JSON routes.
